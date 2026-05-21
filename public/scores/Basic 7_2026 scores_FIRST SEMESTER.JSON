@@ -1,0 +1,70 @@
+{
+  "version": "1.0",
+  "exportDate": "2026-05-16T11:55:03.959Z",
+  "className": "Basic 7",
+  "scoreSheetType": "basic 1",
+  "academicYear": "2026",
+  "termTitle": "FIRST SEMESTER",
+  "students": [
+    {
+      "id": "fb4c1f55-054c-4403-a9e3-df2a87ef9158",
+      "name": "Female Student - Basic 7"
+    },
+    {
+      "id": "bc7fab89-7231-45a6-bdac-a52c28a78d74",
+      "name": "Male Student - Basic 7"
+    }
+  ],
+  "subjects": [
+    {
+      "subjectId": "288e57a4-88db-4f44-95c9-0856e2f6953e",
+      "subjectName": "ENGLISH LANGUAGE",
+      "scores": {}
+    },
+    {
+      "subjectId": "917edc6e-aec1-45a3-9aa6-fa1462278eb7",
+      "subjectName": "MATHEMATICS",
+      "scores": {}
+    },
+    {
+      "subjectId": "7a161f16-0092-4387-a1bb-f4a3d2c61ad4",
+      "subjectName": "INTEGRATED SCIENCE",
+      "scores": {}
+    },
+    {
+      "subjectId": "daed5719-3594-4aea-a940-9b411647f576",
+      "subjectName": "SOCIAL STUDIES",
+      "scores": {}
+    },
+    {
+      "subjectId": "7007304e-ef4c-430e-971b-c592a66db96b",
+      "subjectName": "CREATIVE ARTS & DESIGN",
+      "scores": {}
+    },
+    {
+      "subjectId": "415d940a-5b78-4d1e-995b-9ef073b332f5",
+      "subjectName": "R.M.E",
+      "scores": {}
+    },
+    {
+      "subjectId": "77d75968-3345-4681-959e-af1c3aad55e5",
+      "subjectName": "GHANAIAN LANGUAGE (GA)",
+      "scores": {}
+    },
+    {
+      "subjectId": "db1c3fc1-73b0-479f-bb22-dd78905fb65f",
+      "subjectName": "CARRER TECHNOLOGY",
+      "scores": {}
+    },
+    {
+      "subjectId": "079787f6-f81d-43cc-8c13-1f11fbf29d20",
+      "subjectName": "FRENCH",
+      "scores": {}
+    },
+    {
+      "subjectId": "cdd36243-9151-4944-837b-d2ccad405d51",
+      "subjectName": "COMPUTING",
+      "scores": {}
+    }
+  ]
+}

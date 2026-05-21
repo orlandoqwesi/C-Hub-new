@@ -1,0 +1,33 @@
+{
+  "version": "1.0",
+  "exportDate": "2026-05-16T14:08:24.006Z",
+  "className": "Basic 7",
+  "subjectName": "MATHEMATICS",
+  "scoreSheetType": "basic1",
+  "academicYear": "2027",
+  "termTitle": "THIRD TERM",
+  "students": [
+    {
+      "id": "fb4c1f55-054c-4403-a9e3-df2a87ef9158",
+      "name": "Female Student - Basic 7"
+    },
+    {
+      "id": "bc7fab89-7231-45a6-bdac-a52c28a78d74",
+      "name": "Male Student - Basic 7"
+    }
+  ],
+  "scores": {
+    "fb4c1f55-054c-4403-a9e3-df2a87ef9158": {
+      "classwork": null,
+      "homework": null,
+      "midtermTest": null,
+      "examScore": null
+    },
+    "bc7fab89-7231-45a6-bdac-a52c28a78d74": {
+      "classwork": null,
+      "homework": null,
+      "midtermTest": null,
+      "examScore": null
+    }
+  }
+}

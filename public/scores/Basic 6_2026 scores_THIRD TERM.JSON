@@ -1,0 +1,174 @@
+{
+  "version": "1.0",
+  "exportDate": "2026-05-16T12:00:09.904Z",
+  "className": "Basic 6",
+  "scoreSheetType": "regular",
+  "academicYear": "2026",
+  "termTitle": "THIRD TERM",
+  "students": [
+    {
+      "id": "ef99e3cd-9d16-45a3-b280-c8f4208a0eb8",
+      "name": "ABIGAIL  ARTHUR"
+    },
+    {
+      "id": "dd24bea2-b099-48e7-94c6-8dc4c9728f7d",
+      "name": "ADJAYE ASAFU ERNESTINA"
+    },
+    {
+      "id": "19a0525e-fd15-4664-a290-4b53ba99803b",
+      "name": "ADJEI – BEKOE CLARKSON"
+    },
+    {
+      "id": "86fc85a4-9f92-4eda-96d0-9df4983d3a2d",
+      "name": "AFOTEY  EMMANUEL"
+    },
+    {
+      "id": "e3b16e67-388b-4b6c-9f1c-91320413f08b",
+      "name": "AHETO KEREN AFI"
+    },
+    {
+      "id": "8c8e3dc2-e26a-4a3c-91f0-6c6bd322e626",
+      "name": "AIDOO LAUGHTER NANA KOFI"
+    },
+    {
+      "id": "b387aefb-f57a-463d-b85e-48c6b245f72b",
+      "name": "AKO SOWAH NAA KAI LINDABELL"
+    },
+    {
+      "id": "ff8d2d0a-281d-4cbf-889f-2d5dcb4cb6f3",
+      "name": "AKWEI ADOTEY REGINALD"
+    },
+    {
+      "id": "943ac176-19bc-42ea-8a30-5a5cdd8d42c2",
+      "name": "APPIAH  PRINCE"
+    },
+    {
+      "id": "8f0b94c7-fe2c-4c83-9646-40a0586d0689",
+      "name": "ARTHUR WENDY AKUA"
+    },
+    {
+      "id": "8d1f3942-3bdb-4d1e-ac4c-671f15807397",
+      "name": "ASARE QUANSAH STEPHEN"
+    },
+    {
+      "id": "174a3720-2ae3-44cb-aa00-3407a121e9cf",
+      "name": "BONSI NANA YAW NHYIRA JOSEPH"
+    },
+    {
+      "id": "61cb1b2f-5a66-474c-8d62-4e472cfeab47",
+      "name": "BORKETEY SMITH PERGRAY"
+    },
+    {
+      "id": "4bcf8f5b-3c9d-4ef1-b29c-51c242cade25",
+      "name": "BORTIER TENBI SHEMUEL"
+    },
+    {
+      "id": "ee1a0347-f4ed-4714-a4bc-35364fbf14b3",
+      "name": "BRAKO AFUA NISSI"
+    },
+    {
+      "id": "5ae22ee0-f7e9-4765-a8af-cc7a800193fb",
+      "name": "DEDE TEYETEIKO MIRIAM"
+    },
+    {
+      "id": "a8acf163-f95c-4c83-be30-736e4ae15851",
+      "name": "ESSIEN AUTRY HOLIMS"
+    },
+    {
+      "id": "f98c11a9-a039-40ea-a4ef-0d031721b256",
+      "name": "INKUM  RAQUEL"
+    },
+    {
+      "id": "f6cb9964-fbce-481a-b51a-abf7fcd9bcae",
+      "name": "KONADU NANA YAA"
+    },
+    {
+      "id": "45715a76-69cc-48bd-9cf5-0317e09366df",
+      "name": "KUDOTO  REDEEMER"
+    },
+    {
+      "id": "fed9cbec-8c1c-48ea-b4f5-79aa65c0e619",
+      "name": "KUWOR  MIKEILA"
+    },
+    {
+      "id": "f12c2889-0ec3-41e0-aa7a-5f4cfc939867",
+      "name": "NARH  SHEILA"
+    },
+    {
+      "id": "c1c3b14b-9db5-4cea-bc4a-8ff14c234e1e",
+      "name": "NTI AMA FAVOUR"
+    },
+    {
+      "id": "901e0150-91cb-4eb3-9c54-5cd76830441c",
+      "name": "ODURO NYARKO HENRY"
+    },
+    {
+      "id": "69c3d2aa-66d1-4c8d-883b-9545ff9db721",
+      "name": "OHENE SYLVIA MAAME YAA"
+    },
+    {
+      "id": "67721243-1497-4e60-8c1f-3bc74608f367",
+      "name": "OKYERE  RICHLOVE"
+    },
+    {
+      "id": "79d3a69f-17cc-4e77-88bf-4abf66813081",
+      "name": "OTU PHINEHAS LARYEA"
+    },
+    {
+      "id": "05261a33-cfa8-4336-8a91-3d13b5a45fc2",
+      "name": "TAWIAH NII ASHITEY"
+    }
+  ],
+  "subjects": [
+    {
+      "subjectId": "ae6c8287-3553-44ce-a8c2-24d44b72da90",
+      "subjectName": "ENGLISH LANGUAGE",
+      "scores": {}
+    },
+    {
+      "subjectId": "06ef3128-718f-4ee1-a3e4-8acf4a512854",
+      "subjectName": "NUMERACY (MATHS)",
+      "scores": {}
+    },
+    {
+      "subjectId": "9b055254-aec7-4cab-b0db-c80a5351be41",
+      "subjectName": "NATURAL SCIENCE",
+      "scores": {}
+    },
+    {
+      "subjectId": "c00a1a4d-a387-48a4-8340-904de9b61394",
+      "subjectName": "HISTORY",
+      "scores": {}
+    },
+    {
+      "subjectId": "292fcb3e-afa6-4ad9-bf25-bc8177be3aff",
+      "subjectName": "CREATIVE ARTS",
+      "scores": {}
+    },
+    {
+      "subjectId": "21dbf899-5889-4a7d-a544-529cc8063931",
+      "subjectName": "R.M.E",
+      "scores": {}
+    },
+    {
+      "subjectId": "0384946d-ed61-4cb5-8ef7-c30e3df9284d",
+      "subjectName": "GHANAIAN LANGUAGE (GA)",
+      "scores": {}
+    },
+    {
+      "subjectId": "57dbb60b-c264-424e-9674-baec328d7d46",
+      "subjectName": "FRENCH",
+      "scores": {}
+    },
+    {
+      "subjectId": "e564a613-b673-48fd-bf10-54d8efd6e3b5",
+      "subjectName": "COMPUTING",
+      "scores": {}
+    },
+    {
+      "subjectId": "13e6d0a7-4c3a-4adc-8ad5-5c30d09e61f8",
+      "subjectName": "PHYSICAL EDUCATION",
+      "scores": {}
+    }
+  ]
+}
